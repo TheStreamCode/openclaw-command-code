@@ -152,6 +152,10 @@ Additional scripts: `node scripts/smoke.discovery.mjs` checks static (pre-creden
 discovery, and `node scripts/live-test.mjs` runs live inference using the stored key without
 printing it.
 
+## Related projects
+
+For Muse models billed to a Muse Code subscription in OpenClaw, see [openclaw-muse-code](https://github.com/TheStreamCode/openclaw-muse-code).
+
 ## Support
 
 Usage questions and workflows belong in GitHub Discussions; reproducible defects belong in GitHub
