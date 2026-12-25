@@ -136,7 +136,7 @@ Requirements: Node.js 24 and npm.
 ```bash
 git clone https://github.com/TheStreamCode/openclaw-command-code.git
 cd openclaw-command-code
-npm install
+npm ci
 npm run typecheck
 npm run build
 npm test
@@ -168,7 +168,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must pass the required CI 
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT — see [`LICENSE`](LICENSE). Third-party attributions are in [`NOTICE`](NOTICE) and
+[`TRADEMARKS.md`](TRADEMARKS.md).
 
 ---
 
