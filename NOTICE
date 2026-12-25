@@ -1,0 +1,18 @@
+# Third-party notices
+
+The MIT License in [LICENSE](LICENSE) applies only to project-owned source code,
+documentation, and project-created materials.
+
+This plugin runs inside OpenClaw and imports the OpenClaw plugin SDK at runtime.
+OpenClaw is distributed under the MIT License by its respective authors and is
+not bundled with this repository; its license terms apply to the OpenClaw
+package installed in your environment.
+
+The generated baseline in `src/baseline.models.ts` and the `modelCatalog` block
+in `openclaw.plugin.json` contain model identifiers and metadata returned by the
+public Command Code `/models` endpoint. Model names and provider names remain
+the property of their respective owners and are listed for interoperability
+only.
+
+Trademark attribution and the independence statement are in
+[TRADEMARKS.md](TRADEMARKS.md).
